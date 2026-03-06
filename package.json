@@ -1,0 +1,9 @@
+{
+  "name": "decentralized-ledger",
+  "private": true,
+  "scripts": {
+    "stage1": "npm --prefix stage1-glass-ledger start",
+    "stage2": "npm --prefix stage2-seal-of-keys start",
+    "stage3": "npm --prefix stage3-republic-of-nodes start"
+  }
+}

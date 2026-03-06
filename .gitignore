@@ -1,0 +1,53 @@
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+
+# Odin build artifacts
+*.o
+*.obj
+*.exe
+*.bin
+*.dll
+*.so
+*.dylib
+
+# Odin cache / build folders
+odin-out/
+build/
+
+# Ledger runtime data
+data/ledger.json
+
+# Local node configuration
+*.local.json

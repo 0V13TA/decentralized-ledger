@@ -1,0 +1,17 @@
+{
+  "name": "republic-of-nodes",
+  "version": "0.3.0",
+  "description": "Stage 3: Decentralized peer-to-peer ledger",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "elliptic": "^6.5.5",
+    "express": "^4.19.2",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.1"
+  }
+}
